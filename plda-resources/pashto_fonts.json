@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "fonts": [
+    {
+      "id": "vazirmatn",
+      "name": "Vazirmatn (معیاري انټرنیټي)",
+      "family": "Vazirmatn",
+      "url": "https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap",
+      "type": "google"
+    },
+    {
+      "id": "noto-naskh",
+      "name": "Noto Naskh Arabic (د کتابونو لپاره)",
+      "family": "Noto Naskh Arabic",
+      "url": "https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap",
+      "type": "google"
+    },
+    {
+      "id": "noto-sans",
+      "name": "Noto Sans Arabic (مډرن ډیجیټلي)",
+      "family": "Noto Sans Arabic",
+      "url": "https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap",
+      "type": "google"
+    },
+    {
+      "id": "amiri",
+      "name": "Amiri (کلاسیک او ادبي)",
+      "family": "Amiri",
+      "url": "https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap",
+      "type": "google"
+    }
+  ]
+}
